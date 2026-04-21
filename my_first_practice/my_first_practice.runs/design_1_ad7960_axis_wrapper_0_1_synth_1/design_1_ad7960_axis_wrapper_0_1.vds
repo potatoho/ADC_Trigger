@@ -1,0 +1,298 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Mon Apr 20 16:33:48 2026
+# Process ID: 24760
+# Current directory: C:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.runs/design_1_ad7960_axis_wrapper_0_1_synth_1
+# Command line: vivado.exe -log design_1_ad7960_axis_wrapper_0_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_ad7960_axis_wrapper_0_1.tcl
+# Log file: C:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.runs/design_1_ad7960_axis_wrapper_0_1_synth_1/design_1_ad7960_axis_wrapper_0_1.vds
+# Journal file: C:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.runs/design_1_ad7960_axis_wrapper_0_1_synth_1\vivado.jou
+# Running On: sunset, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 12, Host memory: 33954 MB
+#-----------------------------------------------------------
+source design_1_ad7960_axis_wrapper_0_1.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/annoa/control_register_practice/ip_repo/myip_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_ad7960_axis_wrapper_0_1
+Command: synth_design -top design_1_ad7960_axis_wrapper_0_1 -part xczu7ev-ffvc1156-2-e -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 25316
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2519.008 ; gain = 337.043
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_ad7960_axis_wrapper_0_1' [c:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.gen/sources_1/bd/design_1/ip/design_1_ad7960_axis_wrapper_0_1/synth/design_1_ad7960_axis_wrapper_0_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'ad7960_axis_wrapper' [C:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.srcs/sources_1/new/axi_dma_wrapper.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'ad7960_axis_wrapper' (0#1) [C:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.srcs/sources_1/new/axi_dma_wrapper.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_ad7960_axis_wrapper_0_1' (0#1) [c:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.gen/sources_1/bd/design_1/ip/design_1_ad7960_axis_wrapper_0_1/synth/design_1_ad7960_axis_wrapper_0_1.v:53]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2616.949 ; gain = 434.984
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2634.852 ; gain = 452.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2634.852 ; gain = 452.887
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2634.852 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2740.488 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 2758.359 ; gain = 17.871
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2758.359 ; gain = 576.395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2758.359 ; gain = 576.395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2758.359 ; gain = 576.395
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'cap_state_reg' in module 'ad7960_axis_wrapper'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ad7960_axis_wrapper'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                CAP_IDLE |                              001 |                               00
+                CAP_POST |                              010 |                               01
+                CAP_SNAP |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'cap_state_reg' using encoding 'one-hot' in module 'ad7960_axis_wrapper'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 ST_IDLE |                              001 |                               00
+                 ST_READ |                              010 |                               01
+                 ST_SEND |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'ad7960_axis_wrapper'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2758.359 ; gain = 576.395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   17 Bit       Adders := 3     
+	   2 Input   16 Bit       Adders := 3     
+	   2 Input   12 Bit       Adders := 3     
+	   2 Input    9 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 2     
+	               16 Bit    Registers := 2     
+	               12 Bit    Registers := 3     
+	                9 Bit    Registers := 1     
+	                1 Bit    Registers := 11    
++---RAMs : 
+	              72K Bit	(4096 X 18 bit)          RAMs := 1     
+	              18K Bit	(1024 X 18 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input   18 Bit        Muxes := 1     
+	   3 Input   16 Bit        Muxes := 3     
+	   3 Input   12 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 10    
+	   3 Input    1 Bit        Muxes := 13    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2758.359 ; gain = 576.395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++---------------------------------+---------------------+-----------+----------------------+----------------+
+|Module Name                      | RTL Object          | Inference | Size (Depth x Width) | Primitives     | 
++---------------------------------+---------------------+-----------+----------------------+----------------+
+|design_1_ad7960_axis_wrapper_0_1 | inst/ring_mem_reg   | Implied   | 4 K x 18             | RAM64M8 x 192  | 
+|design_1_ad7960_axis_wrapper_0_1 | inst/frame_mem0_reg | Implied   | 1 K x 18             | RAM64M8 x 48   | 
+|design_1_ad7960_axis_wrapper_0_1 | inst/frame_mem1_reg | Implied   | 1 K x 18             | RAM64M8 x 48   | 
++---------------------------------+---------------------+-----------+----------------------+----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 3196.820 ; gain = 1014.855
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 3198.078 ; gain = 1016.113
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++---------------------------------+---------------------+-----------+----------------------+----------------+
+|Module Name                      | RTL Object          | Inference | Size (Depth x Width) | Primitives     | 
++---------------------------------+---------------------+-----------+----------------------+----------------+
+|design_1_ad7960_axis_wrapper_0_1 | inst/ring_mem_reg   | Implied   | 4 K x 18             | RAM64M8 x 192  | 
+|design_1_ad7960_axis_wrapper_0_1 | inst/frame_mem0_reg | Implied   | 1 K x 18             | RAM64M8 x 48   | 
+|design_1_ad7960_axis_wrapper_0_1 | inst/frame_mem1_reg | Implied   | 1 K x 18             | RAM64M8 x 48   | 
++---------------------------------+---------------------+-----------+----------------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 3217.145 ; gain = 1035.180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 3231.762 ; gain = 1049.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 3231.762 ; gain = 1049.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 3231.762 ; gain = 1049.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 3231.762 ; gain = 1049.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 3231.762 ; gain = 1049.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 3231.762 ; gain = 1049.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |CARRY8  |     2|
+|2     |LUT1    |     4|
+|3     |LUT2    |    20|
+|4     |LUT3    |    26|
+|5     |LUT4    |    26|
+|6     |LUT5    |    72|
+|7     |LUT6    |   635|
+|8     |MUXF7   |   216|
+|9     |MUXF8   |    72|
+|10    |RAM64M8 |   288|
+|11    |FDRE    |   220|
+|12    |FDSE    |     2|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 3231.762 ; gain = 1049.797
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:27 . Memory (MB): peak = 3231.762 ; gain = 926.289
+Synthesis Optimization Complete : Time (s): cpu = 00:00:26 ; elapsed = 00:00:29 . Memory (MB): peak = 3231.762 ; gain = 1049.797
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.021 . Memory (MB): peak = 3243.820 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 578 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'design_1_ad7960_axis_wrapper_0_1' is not ideal for floorplanning, since the cellview 'ad7960_axis_wrapper' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3275.645 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 288 instances were transformed.
+  RAM64M8 => RAM64M8 (RAMD64E(x8)): 288 instances
+
+Synth Design complete, checksum: a125ba62
+INFO: [Common 17-83] Releasing license: Synthesis
+30 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:33 ; elapsed = 00:00:37 . Memory (MB): peak = 3275.645 ; gain = 2197.391
+INFO: [Common 17-1381] The checkpoint 'C:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.runs/design_1_ad7960_axis_wrapper_0_1_synth_1/design_1_ad7960_axis_wrapper_0_1.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_ad7960_axis_wrapper_0_1, cache-ID = 01d68654c67ebe42
+INFO: [Common 17-1381] The checkpoint 'C:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.runs/design_1_ad7960_axis_wrapper_0_1_synth_1/design_1_ad7960_axis_wrapper_0_1.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_ad7960_axis_wrapper_0_1_utilization_synth.rpt -pb design_1_ad7960_axis_wrapper_0_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Apr 20 16:34:37 2026...

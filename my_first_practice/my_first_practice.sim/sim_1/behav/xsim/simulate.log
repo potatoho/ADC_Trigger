@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+PASS: data=100, tlast=0, time=145000
+PASS: data=-50, tlast=1, time=175000
+PASS: data=200, tlast=0, time=205000
+PASS: data=-100, tlast=1, time=235000
+PASS: data=200, tlast=0, time=265000
+PASS: data=50, tlast=1, time=295000
+PASS: data=123, tlast=1, time=325000
+ALL TESTS DONE
+$finish called at time : 425 ns : File "C:/Users/annoa/control_register_practice/my_first_practice/my_first_practice.srcs/sim_1/new/test.v" Line 118

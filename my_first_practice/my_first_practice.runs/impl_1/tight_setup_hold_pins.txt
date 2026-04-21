@@ -1,0 +1,16 @@
++===============================+===================+=================================================+
+| Launch Setup Clock            | Launch Hold Clock | Pin                                             |
++===============================+===================+=================================================+
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[4]/CE |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[3]/CE |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[2]/CE |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[1]/CE |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[0]/CE |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/cap_active_sclk_reg/D  |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/wr_en_sclk_reg/D       |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[3]/D  |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[0]/D  |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[2]/D  |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[1]/D  |
+| clk_out1_design_1_clk_wiz_0_0 | adc_dco_clk       | design_1_i/AD7960_0/inst/bit_cnt_sclk_reg[4]/D  |
++-------------------------------+-------------------+-------------------------------------------------+

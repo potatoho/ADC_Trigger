@@ -1,0 +1,7 @@
+Running: xsim.dir/design_1_wrapper_behav/xsimk.exe -simmode gui -wdb design_1_wrapper_behav.wdb -simrunnum 0 -socket 62423
+Design successfully loaded
+Design Loading Memory Usage: 36444 KB (Peak: 36444 KB)
+Design Loading CPU Usage: 78 ms
+Simulation completed
+Simulation Memory Usage: 62476 KB (Peak: 62476 KB)
+Simulation CPU Usage: 218 ms
