@@ -1,0 +1,31 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// --------------------------------------------------------------------------------
+// Tool Version: Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+// Date        : Tue Dec 30 17:14:54 2025
+// Host        : sunset running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode synth_stub
+//               c:/Users/annoa/25_12_30/25_12_30.gen/sources_1/bd/design_1/ip/design_1_fifo_generator_0_0/design_1_fifo_generator_0_0_stub.v
+// Design      : design_1_fifo_generator_0_0
+// Purpose     : Stub declaration of top-level module interface
+// Device      : xczu7ev-ffvc1156-2-e
+// --------------------------------------------------------------------------------
+
+// This empty module with port declaration file causes synthesis tools to infer a black box for IP.
+// The synthesis directives are for Synopsys Synplify support to prevent IO buffer insertion.
+// Please paste the declaration into a Verilog source file or add the file as an additional source.
+(* x_core_info = "fifo_generator_v13_2_7,Vivado 2022.2" *)
+module design_1_fifo_generator_0_0(srst, wr_clk, rd_clk, din, wr_en, rd_en, dout, full, 
+  empty, wr_rst_busy, rd_rst_busy)
+/* synthesis syn_black_box black_box_pad_pin="srst,wr_clk,rd_clk,din[17:0],wr_en,rd_en,dout[17:0],full,empty,wr_rst_busy,rd_rst_busy" */;
+  input srst;
+  input wr_clk;
+  input rd_clk;
+  input [17:0]din;
+  input wr_en;
+  input rd_en;
+  output [17:0]dout;
+  output full;
+  output empty;
+  output wr_rst_busy;
+  output rd_rst_busy;
+endmodule

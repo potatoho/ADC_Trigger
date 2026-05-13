@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sun May  3 13:01:39 2026
+# Process ID: 42636
+# Current directory: C:/Users/annoa/control_register_practice/RTL_FRAME_COUNTER
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7836 C:\Users\annoa\control_register_practice\RTL_FRAME_COUNTER\RTL_FRAME_COUNTER.xpr
+# Log file: C:/Users/annoa/control_register_practice/RTL_FRAME_COUNTER/vivado.log
+# Journal file: C:/Users/annoa/control_register_practice/RTL_FRAME_COUNTER\vivado.jou
+# Running On: sunset, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 12, Host memory: 33954 MB
+#-----------------------------------------------------------
+start_gui
+oopen_project C:/Users/annoa/control_register_practice/RTL_FRAME_COUNTER/RTL_FRAME_COUNTER.xprupdate_compile_order -fileset sources_1
+update_module_reference design_1_ad7960_axis_wrapper_0_1
+regenerate_bd_layout
+validate_bd_design
+regenerate_bd_layout
+save_bd_design
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+write_hw_platform -fixed -include_bit -force -file C:/Users/annoa/control_register_practice/RTL_FRAME_COUNTER/design_1_wrapper.xsa
