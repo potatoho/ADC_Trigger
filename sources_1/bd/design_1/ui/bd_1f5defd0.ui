@@ -1,0 +1,109 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.247214",
+   "Default View_TopLeft":"-105,-133",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port port-id_adc_d_p -pg 1 -lvl 0 -x -20 -y 240 -defaultsOSRD
+preplace port port-id_adc_d_n -pg 1 -lvl 0 -x -20 -y 270 -defaultsOSRD
+preplace port port-id_adc_dco_p -pg 1 -lvl 0 -x -20 -y 300 -defaultsOSRD
+preplace port port-id_adc_dco_n -pg 1 -lvl 0 -x -20 -y 330 -defaultsOSRD
+preplace port port-id_adc_cnv_p -pg 1 -lvl 11 -x 4120 -y 170 -defaultsOSRD
+preplace port port-id_adc_cnv_n -pg 1 -lvl 11 -x 4120 -y 200 -defaultsOSRD
+preplace port port-id_adc_clk_p -pg 1 -lvl 11 -x 4120 -y 230 -defaultsOSRD
+preplace port port-id_adc_clk_n -pg 1 -lvl 11 -x 4120 -y 260 -defaultsOSRD
+preplace port port-id_clk_125_p -pg 1 -lvl 0 -x -20 -y 1040 -defaultsOSRD
+preplace port port-id_clk_125_n -pg 1 -lvl 0 -x -20 -y 1070 -defaultsOSRD
+preplace port port-id_trig -pg 1 -lvl 0 -x -20 -y 870 -defaultsOSRD
+preplace port port-id_alarm -pg 1 -lvl 11 -x 4120 -y 860 -defaultsOSRD
+preplace portBus en -pg 1 -lvl 11 -x 4120 -y 140 -defaultsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 7 -x 2650 -y 610 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 10 -x 3930 -y 730 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 8 -x 3130 -y 200 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 8 -x 3130 -y 80 -defaultsOSRD
+preplace inst clk125_buf_0 -pg 1 -lvl 2 -x 590 -y 1060 -defaultsOSRD
+preplace inst clk_wiz_1 -pg 1 -lvl 9 -x 3500 -y 1050 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 5 -x 1860 -y 600 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 6 -x 2210 -y 550 -defaultsOSRD
+preplace inst ps8_0_axi_periph -pg 1 -lvl 8 -x 3130 -y 640 -defaultsOSRD
+preplace inst rst_ps8_0_100M -pg 1 -lvl 1 -x 190 -y 760 -defaultsOSRD
+preplace inst xlconstant_2 -pg 1 -lvl 4 -x 1430 -y 750 -defaultsOSRD
+preplace inst axis_data_fifo_0 -pg 1 -lvl 4 -x 1430 -y 570 -defaultsOSRD
+preplace inst fifo_generator_0 -pg 1 -lvl 10 -x 3930 -y 460 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 8 -x 3130 -y 390 -defaultsOSRD
+preplace inst AD7960_0 -pg 1 -lvl 9 -x 3500 -y 280 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 6 -x 2210 -y 740 -defaultsOSRD
+preplace inst myip_0 -pg 1 -lvl 9 -x 3500 -y 880 -defaultsOSRD
+preplace inst ad7960_axis_wrapper_0 -pg 1 -lvl 2 -x 590 -y 540 -defaultsOSRD
+preplace inst axis_gain_offset_0 -pg 1 -lvl 3 -x 1000 -y 580 -defaultsOSRD
+preplace netloc AD7960_0_clk_neg_o 1 9 2 NJ 240 4100J
+preplace netloc AD7960_0_clk_pos_o 1 9 2 3740J 230 NJ
+preplace netloc AD7960_0_cnv_neg_o 1 9 2 NJ 200 NJ
+preplace netloc AD7960_0_cnv_pos_o 1 9 2 3740J 170 NJ
+preplace netloc AD7960_0_data_o 1 1 9 390 430 NJ 430 NJ 430 NJ 430 NJ 430 NJ 430 2950J 490 NJ 490 3710
+preplace netloc AD7960_0_data_rd_rdy_o 1 1 9 410 830 NJ 830 NJ 830 1640J 810 NJ 810 NJ 810 NJ 810 3300J 750 3660
+preplace netloc AD7960_0_en_o 1 9 2 3740J 140 NJ
+preplace netloc AD7960_0_fifo_din_o 1 9 1 3720 360n
+preplace netloc AD7960_0_fifo_rd_clk_o 1 9 1 3670 380n
+preplace netloc AD7960_0_fifo_rd_en_o 1 9 1 3690 400n
+preplace netloc AD7960_0_fifo_rst_o 1 9 1 3740 300n
+preplace netloc AD7960_0_fifo_wr_clk_o 1 9 1 3700 320n
+preplace netloc AD7960_0_fifo_wr_en_o 1 9 1 3730 340n
+preplace netloc ad7960_axis_wrapper_0_m_axis_tdata 1 2 1 N 520
+preplace netloc ad7960_axis_wrapper_0_m_axis_tlast 1 2 1 N 540
+preplace netloc ad7960_axis_wrapper_0_m_axis_tvalid 1 2 1 N 560
+preplace netloc axi_dma_0_s2mm_introut 1 5 1 2050 620n
+preplace netloc axi_dma_0_s_axis_s2mm_tready 1 4 6 1620 750 2070J 680 2350J 780 NJ 780 3310J 760 3690J
+preplace netloc axis_data_fifo_0_m_axis_tdata 1 4 6 1620 440 NJ 440 NJ 440 2940J 460 3290J 500 3650
+preplace netloc axis_data_fifo_0_m_axis_tlast 1 4 1 1630 570n
+preplace netloc axis_data_fifo_0_m_axis_tvalid 1 4 6 1610 820 NJ 820 NJ 820 NJ 820 3320J 770 3740J
+preplace netloc axis_data_fifo_0_s_axis_tready 1 3 1 1210 570n
+preplace netloc axis_gain_offset_0_m_axis_tdata 1 3 1 1190 530n
+preplace netloc axis_gain_offset_0_m_axis_tlast 1 3 1 1200 550n
+preplace netloc axis_gain_offset_0_m_axis_tvalid 1 3 1 N 590
+preplace netloc axis_gain_offset_0_pmod_alarm 1 3 8 1200J 970 NJ 970 NJ 970 NJ 970 NJ 970 NJ 970 3740J 860 NJ
+preplace netloc axis_gain_offset_0_s_axis_tready 1 2 1 N 580
+preplace netloc clk125_buf_0_clk_125 1 2 7 N 1060 NJ 1060 NJ 1060 NJ 1060 NJ 1060 NJ 1060 NJ
+preplace netloc clk_125_n_0_1 1 0 2 NJ 1070 NJ
+preplace netloc clk_125_p_0_1 1 0 2 NJ 1040 380J
+preplace netloc clk_wiz_0_clk_out1 1 8 1 3330 60n
+preplace netloc clk_wiz_0_clk_out2 1 8 1 3320 80n
+preplace netloc clk_wiz_0_locked 1 8 1 3310 100n
+preplace netloc clk_wiz_1_clk_out1 1 9 1 3730 660n
+preplace netloc d_neg_i_0_1 1 0 9 NJ 270 NJ 270 NJ 270 NJ 270 NJ 270 NJ 270 NJ 270 NJ 270 NJ
+preplace netloc d_pos_i_0_1 1 0 9 NJ 240 NJ 240 NJ 240 NJ 240 NJ 240 NJ 240 NJ 240 2990J 260 3320J
+preplace netloc dco_neg_i_0_1 1 0 9 0J 290 NJ 290 NJ 290 NJ 290 NJ 290 NJ 290 NJ 290 NJ 290 3310J
+preplace netloc dco_pos_i_0_1 1 0 9 NJ 300 NJ 300 NJ 300 NJ 300 NJ 300 NJ 300 NJ 300 NJ 300 3330J
+preplace netloc fifo_generator_0_dout 1 8 2 3320 480 NJ
+preplace netloc fifo_generator_0_empty 1 8 2 3330 460 NJ
+preplace netloc fifo_generator_0_full 1 8 2 3310 470 3680J
+preplace netloc myip_0_gain_reg 1 9 1 N 870
+preplace netloc myip_0_mode_reg 1 9 1 N 850
+preplace netloc myip_0_offset_reg 1 1 9 400 650 760 800 1180J 1120 NJ 1120 NJ 1120 NJ 1120 NJ 1120 NJ 1120 3710
+preplace netloc myip_0_status_reg 1 2 8 780 980 NJ 980 NJ 980 NJ 980 NJ 980 NJ 980 NJ 980 3670
+preplace netloc rst_ps8_0_100M_peripheral_aresetn 1 1 9 360 670 770 720 1220 690 1650 830 NJ 830 2350J 790 2990 790 3310 790 3670J
+preplace netloc trig_in_0_1 1 0 10 0J 650 390 820 760J 840 NJ 840 NJ 840 NJ 840 NJ 840 NJ 840 3330J 780 NJ
+preplace netloc xlconcat_0_dout 1 6 1 2360J 640n
+preplace netloc xlconstant_0_dout 1 8 1 3270J 200n
+preplace netloc xlconstant_1_dout 1 8 1 NJ 390
+preplace netloc xlconstant_2_dout 1 4 1 1640J 570n
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 9 10 640 380 660 750 730 1230 820 1600 760 2060 640 2340 700 2980 830 3280J
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 9 20 660 370J 810 NJ 810 NJ 810 1620J 800 NJ 800 NJ 800 2960 800 3270J
+preplace netloc ad7960_axis_wrapper_0_m_axis 1 2 1 N 500
+preplace netloc axi_dma_0_M_AXI_S2MM 1 5 1 2050 520n
+preplace netloc axis_data_fifo_0_M_AXIS 1 4 1 N 530
+preplace netloc axis_gain_offset_0_m_axis 1 3 1 1180 510n
+preplace netloc ps8_0_axi_periph_M00_AXI 1 4 5 1630 450 NJ 450 NJ 450 NJ 450 3270
+preplace netloc ps8_0_axi_periph_M01_AXI 1 8 1 3290 650n
+preplace netloc smartconnect_0_M00_AXI 1 6 1 2340 550n
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 7 1 2970 560n
+levelinfo -pg 1 -20 190 590 1000 1430 1860 2210 2650 3130 3500 3930 4120
+pagesize -pg 1 -db -bbox -sgen -140 0 4240 1130
+"
+}
+{
+   "da_axi4_cnt":"2",
+   "da_clkrst_cnt":"3",
+   "da_zynq_ultra_ps_e_cnt":"1"
+}
